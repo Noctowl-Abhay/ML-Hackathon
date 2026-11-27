@@ -7,6 +7,13 @@
 
 PathSnap takes noisy GPS observations (longitude, latitude, time) and a directed road network, decides which road segment each observation belongs to, and reconstructs a physically plausible vehicle route. It does this by turning map matching into **binary candidate classification (Logistic Regression) followed by sequential route decoding (HMM/Viterbi)**, and serves the result through a **FastAPI** backend and a browser UI that runs on a second laptop.
 
+| SRN | Name |
+| --- | --- |
+PES1UG24CS834 | Rakshitha TS |
+PES1UG24CS550 | Abdul Muheeth K |
+PES1UG24CS551 | Abhay Dubey H |
+PES1UG24CS845 | Shreyas K |
+
 ---
 
 ## Table of contents
